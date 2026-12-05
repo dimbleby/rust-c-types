@@ -1,5 +1,9 @@
 # Changelog
 
+## 7.0.0 (5 December 2026)
+
+- update windows-sys
+
 ## 6.0.0 (6 September 2025)
 
 - update windows-sys
